@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Text-Soundex"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Soundex AND (GPL-1.0-or-later OR Artistic-1.0-Perl)"
+          }
+        }
+      ],
+      "name": "perl-Text-Soundex",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Text-Soundex"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.05-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "ba656a086c429a0c693e2610b3e30af574c392afefe35b1226f17e93e3c4716d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b4b21c6566dff3235d4f1b17c7f7452fc8ab58462129b09b725d3ada23c1018f"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Text-Soundex@3.05-1",
+      "type": "library",
+      "version": "3.05-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f6dd55b4280b25dea978221839864382560074e1d6933395faee2510c2db60ed"
+        }
+      ],
+      "name": "Text-Soundex-3.05.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/R/RJ/RJBS/Text-Soundex-3.05.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Text-Soundex-3.05.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Text-Soundex"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Soundex AND (GPL-1.0-or-later OR Artistic-1.0-Perl)"
+          }
+        }
+      ],
+      "name": "perl-Text-Soundex",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Text-Soundex"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.05-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "ba656a086c429a0c693e2610b3e30af574c392afefe35b1226f17e93e3c4716d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b4b21c6566dff3235d4f1b17c7f7452fc8ab58462129b09b725d3ada23c1018f"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Text-Soundex@3.05-1",
+      "type": "library",
+      "version": "3.05-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

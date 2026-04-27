@@ -1,0 +1,116 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-text-soundex:perl-text-soundex:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "findutils",
+      "gcc",
+      "make",
+      "perl",
+      "perl(Config)",
+      "perl(Exporter)",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(Test::More)",
+      "perl(XSLoader)",
+      "perl(deprecate)",
+      "perl(if)",
+      "perl(strict)",
+      "perl-devel"
+    ],
+    "Requires": [
+      "perl(Carp)",
+      "perl(Text::Unidecode)",
+      "perl(XSLoader)",
+      "perl(deprecate)",
+      "perl-Test-Harness",
+      "perl-Text-Soundex = 3.05-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Text-Soundex@3.05-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "b4b21c6566dff3235d4f1b17c7f7452fc8ab58462129b09b725d3ada23c1018f",
+  "metadata_format": 2,
+  "package_dir": "perl-Text-Soundex",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Text-Soundex.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Text-Soundex-3.05.tar.gz",
+        "gost12": "826a5fce0007be9acfbbb70168b732be9b2ac6434394a9f689324a9cb7352852",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Text-Soundex-3.05.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/R/RJ/RJBS/Text-Soundex-3.05.tar.gz",
+        "sha256": "f6dd55b4280b25dea978221839864382560074e1d6933395faee2510c2db60ed",
+        "size": 15527,
+        "token": "https://cpan.metacpan.org/authors/id/R/RJ/RJBS/Text-Soundex-3.05.tar.gz",
+        "wanted": "Text-Soundex-3.05.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.05-1",
+    "gost12": "f7a6196249f604062c57fa59480aa477612cd28c91d38e13441af99fd969c853",
+    "license": "Soundex AND (GPL-1.0-or-later OR Artistic-1.0-Perl)",
+    "name_tag": "perl-Text-Soundex",
+    "preprocessed_sha256": "9dbf033d5c11107a98da9c3002686c6785e4abab0438ed65d649697707f31a1c",
+    "release": "1",
+    "sha256": "ba656a086c429a0c693e2610b3e30af574c392afefe35b1226f17e93e3c4716d",
+    "summary": "Implementation of the soundex algorithm",
+    "url": "https://metacpan.org/release/Text-Soundex",
+    "version": "3.05"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

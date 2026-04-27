@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Text-Soundex-3.05.tar.gz",
+      "gost12": "826a5fce0007be9acfbbb70168b732be9b2ac6434394a9f689324a9cb7352852",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Text-Soundex-3.05.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/R/RJ/RJBS/Text-Soundex-3.05.tar.gz",
+      "sha256": "f6dd55b4280b25dea978221839864382560074e1d6933395faee2510c2db60ed",
+      "size": 15527,
+      "token": "https://cpan.metacpan.org/authors/id/R/RJ/RJBS/Text-Soundex-3.05.tar.gz",
+      "wanted": "Text-Soundex-3.05.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Text-Soundex",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.05-1",
+    "name": "perl-Text-Soundex",
+    "release": "1",
+    "version": "3.05"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Text-Soundex.spec",
+    "gost12": "f7a6196249f604062c57fa59480aa477612cd28c91d38e13441af99fd969c853",
+    "preprocessed_sha256": "9dbf033d5c11107a98da9c3002686c6785e4abab0438ed65d649697707f31a1c",
+    "sha256": "ba656a086c429a0c693e2610b3e30af574c392afefe35b1226f17e93e3c4716d"
+  }
+}
